@@ -4,6 +4,14 @@
 
 每个研究问题占一个同级目录，笔记放在 [docs](../docs/)。不同目录中的 Lean 模块可以互相引用，也可以直接复用首辑的定义。研究笔记按问题组织，每篇都列出原文、翻译选择、证明和反例。点击文件名可读证明。
 
+## [例外给全体划界，全体能给例外定位吗？](../docs/constitution.zh.md)
+
+| 问题 | Lean |
+|---|---|
+| 只知道满足者，能否认出函数在哪里失效？ | [FunctionGap](constitution/FunctionGap.lean) |
+| 双方都能规定对方，什么条件下才有唯一解？ | [Reciprocity](constitution/Reciprocity.lean) |
+| 同一份档案和同一套关系能支持几个全体、几个位置？ | [ArchiveCuts](constitution/ArchiveCuts.lean) · [TwoRoles](constitution/TwoRoles.lean) |
+
 ## [换掉占据者，凭什么还说是同一个位置？](../docs/places.zh.md)
 
 | 问题 | Lean |
