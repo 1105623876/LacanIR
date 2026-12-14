@@ -4,6 +4,17 @@
 
 每个研究问题占一个同级目录，笔记放在 [docs](../docs/)。不同目录中的 Lean 模块可以互相引用，也可以直接复用首辑的定义。研究笔记按问题组织，每篇都列出原文、翻译选择、证明和反例。点击文件名可读证明。
 
+## [第一句对第二句也成立](../docs/dire-dit.zh.md)
+
+先读[三个思想实验](../docs/dire-dit.zh.md#三个思想实验)。从「我完全理解你的意思」到「我喜欢你」，再到十年后那句「如果当时我答应了你」。
+
+| 问题 | Lean |
+|---|---|
+| 固定「这条陈述」的指称，还能还原同一份档案吗？ | [Reference](dire-dit/Reference.lean) |
+| 能从一次言说开启的回应认出它吗？ | [Consequences](dire-dit/Consequences.lean) |
+| 什么时候可以用筛选原档案的命题替代一次记录？ | [Enacting](dire-dit/Enacting.lean) |
+| 每次都可以再说一句，为什么还会有永久的例外？ | [Reentry](dire-dit/Reentry.lean) |
+
 ## [例外给全体划界，全体能给例外定位吗？](../docs/constitution.zh.md)
 
 | 问题 | Lean |
