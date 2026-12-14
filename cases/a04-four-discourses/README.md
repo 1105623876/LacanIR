@@ -1,5 +1,7 @@
 # A04｜四次回到原位，怎么知道不是一步也没动？
 
-[原文和可争论假设](SOURCE.md) · [独立回译与裂缝](GAP.md) · [首轮编译核验](BUILD.md)
+[原文与假设](SOURCE.md) · [首轮评审](GAP.md) · [编译记录](BUILD.md)
 
-本案各版本及不同假设分别保存在 interpretations/。新增模型不覆盖首轮。
+- [首轮 · 第四步回来，还得看前三步](interpretations/fixed-grid/README.md) · [Lean](interpretations/fixed-grid/Model.lean)
+
+[← 案例索引 · Case index](../README.md)

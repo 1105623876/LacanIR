@@ -1,5 +1,7 @@
-# 找到了所求之物，也就找到了欲望之因吗？
+# B05｜找到了所求之物，也就找到了欲望之因吗？
 
-[原文和可争论假设](SOURCE.md) · [独立回译与裂缝](GAP.md) · [首轮编译核验](BUILD.md)
+[原文与假设](SOURCE.md) · [首轮评审](GAP.md) · [编译记录](BUILD.md)
 
-本案各版本及不同假设分别保存在 interpretations/。新增模型不覆盖首轮。
+- [首轮 · 同样去找旧版，先送一张再版试试](interpretations/substitute-first/README.md) · [Lean](interpretations/substitute-first/Model.lean)
+
+[← 案例索引 · Case index](../README.md)

@@ -5,7 +5,7 @@ from pathlib import Path
 import re
 import sys
 
-root = Path(__file__).resolve().parent
+root = Path(__file__).resolve().parents[1]
 state = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
 dest = Path(sys.argv[2])
 
@@ -34,20 +34,20 @@ if not rows or len(good) != len(rows):
 reruns = [row["case"] for row in rows if (root/"cases"/row["case"]/"RERUN.md").exists()]
 assert all(len(row["models"]) >= 2 for row in rows if row["case"] in reruns)
 out = ["# LacanIR｜逐案笔记", "",
-       f"{len(rows)} 案有核对过的原典、已编译的 Lean 模型和独立裂缝审查；{len(reruns)} 案另有复跑。首轮三个预实验不计入，A01 是非全问题中新检验的划界分支。",
+       f"{len(rows)} 案有核对过的原典、已编译的 Lean 模型和独立裂缝审查；{len(reruns)} 案另有复跑。本册只收录本次报告中的独立案例，三个预实验另见案例索引。",
        "每案先读原文卡，再看审查。反模型否定的是该案写明的推论，并不自动否定原文。", "",
        "## 目录", ""]
 for row in rows:
     case = root/"cases"/row["case"]
     key = case.name.split('-')[0].upper()
     title = (case/"SOURCE.md").read_text(encoding="utf-8").splitlines()[0].lstrip("# ").strip()
-    title = re.sub(r'^[ABC]0[1-9]\s*[｜|]\s*','',title)
+    title = re.sub(r'^[A-Z][0-9]+\s*[｜|]\s*','',title)
     out.append(f"- [{key}｜{title}](#{key.lower()})" + ("（附复跑）" if row["case"] in reruns else ""))
 for row in rows:
     case=root/"cases"/row["case"]
     key=case.name.split('-')[0].upper()
     title=(case/"SOURCE.md").read_text(encoding="utf-8").splitlines()[0].lstrip("# ").strip()
-    title=re.sub(r'^[ABC]0[1-9]\s*[｜|]\s*','',title)
+    title=re.sub(r'^[A-Z][0-9]+\s*[｜|]\s*','',title)
     out += ["", f"## {key}", "", f"**{title}**", "", "### 原文与两种读法", "", get_body(case/"SOURCE.md"),
            "", "### 独立回译与裂缝", "", get_body(case/"GAP.md")]
     if row["case"] in reruns:
@@ -55,5 +55,5 @@ for row in rows:
         second = case / "RERUN-REVIEW.md"
         if second.exists():
             out += ["", "### 补跑独立复核", "", get_body(second)]
-    out += ["", f"核验：{len(row['models'])} 个 Lean 文件通过严格编译。", ""]
+    out += ["", f"本案有 {len(row['models'])} 个 Lean 文件通过严格编译。", ""]
 dest.write_text("\n".join(out)+"\n",encoding="utf-8")

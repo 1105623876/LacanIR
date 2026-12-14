@@ -1,4 +1,4 @@
-> 首轮冻结记录。旧命令和路径仅供追溯；本版请从根目录运行 `python3 verify.py`。
+> 首轮冻结记录。旧命令和路径仅供追溯；本版请从根目录运行 `python3 scripts/verify.py --case no-meta-guarantor`。
 
 # 003 复现清单
 
