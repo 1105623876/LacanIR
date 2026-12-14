@@ -1,6 +1,6 @@
 # LacanIR
 
-**简体中文** · [English](README.en.md)　　[案例索引](cases/README.md) · [首辑研究札记](docs/first-series.zh.md) · [复现](docs/verification/README.md)
+**简体中文** · [English](README.en.md)　　[案例索引](cases/README.md) · [跨案例实验](experiments/README.md) · [首辑研究札记](docs/first-series.zh.md) · [复现](docs/verification/README.md)
 
 > We do not aim to prove Jacques Lacan right. We aim to make Lacan formally disputable in Lean 4.
 

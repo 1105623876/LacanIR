@@ -27,8 +27,9 @@ models = {
 
 
 def original(name):
-    if name == "Milan":
-        base = ROOT / "cases/capitalist-discourse"
+    pilots = {"Milan": "capitalist-discourse", "OtherSite": "no-meta-guarantor"}
+    if name in pilots:
+        base = ROOT / "cases" / pilots[name]
         parts = json.loads((base / "CHECK.json").read_text())["parts"]
         return b"".join((base / p).read_bytes() for p in parts)
     return (ROOT / "cases" / models[name] / "Model.lean").read_bytes()
@@ -36,31 +37,36 @@ def original(name):
 
 lean, version = compiler(None)
 print(version, flush=True)
-studies = sorted(HERE.glob("*.lean"))
-if sys.argv[1:]:
-    studies = [p for p in studies if p.stem in sys.argv[1:]]
-if not studies:
-    raise SystemExit("No studies selected")
+studies = {p.stem: p for p in sorted(HERE.glob("*.lean"))}
+selected = sys.argv[1:] or list(studies)
+if not selected or not set(selected) <= studies.keys():
+    raise SystemExit(f"Available studies: {', '.join(studies)}")
 
-with TemporaryDirectory() as work:
-    flags = [lean, "-DwarningAsError=true", "-DautoImplicit=false"]
-    for study in studies:
-        print(f"\n{study.name}", flush=True)
-        for line in study.read_text().splitlines():
-            if not line.startswith("import "):
-                continue
-            name = line.split()[1]
-            src = Path(work) / (name + ".lean")
-            if src.exists():
-                continue
-            src.write_bytes(original(name))
-            build = subprocess.run(flags + ["-R", work, "-o", src.with_suffix(".olean"), src],
-                                   cwd=ROOT, text=True, stdout=subprocess.PIPE)
-            if build.returncode or "sorryAx" in build.stdout:
-                raise SystemExit(build.stdout)
-        result = subprocess.run(flags + [study], env=dict(os.environ, LEAN_PATH=work),
-                                cwd=ROOT, text=True, stdout=subprocess.PIPE)
-        print(result.stdout, end="")
-        if result.returncode or "sorryAx" in result.stdout:
-            raise SystemExit(f"Failed: {study.name}")
-print(f"Checked {len(studies)} studies.")
+
+def build(name, work):
+    target = work / (name + ".olean")
+    if target.exists():
+        return
+    if name in studies:
+        src = studies[name]
+        for line in src.read_text().splitlines():
+            if line.startswith("import "):
+                build(line.split()[1], work)
+        print(f"\n{src.name}", flush=True)
+    else:
+        src = work / (name + ".lean")
+        src.write_bytes(original(name))
+    cmd = [lean, "-DwarningAsError=true", "-DautoImplicit=false",
+           "-R", src.parent, "-o", target, src]
+    result = subprocess.run(cmd, env=dict(os.environ, LEAN_PATH=str(work)),
+                            cwd=ROOT, text=True, stdout=subprocess.PIPE)
+    if name in studies or result.returncode:
+        print(result.stdout, end="", flush=True)
+    if result.returncode or "sorryAx" in result.stdout:
+        raise SystemExit(f"Failed: {name}")
+
+
+with TemporaryDirectory() as temp:
+    for name in selected:
+        build(name, Path(temp))
+print(f"Checked {len(selected)} studies.")
