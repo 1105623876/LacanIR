@@ -1,0 +1,347 @@
+{
+  "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "cases": [
+    {
+      "case": "a01-boundary-exception",
+      "source_sha256": "5e99abdf0caa789f199c81f392b93729d93e08cb0d6eaf6e995eb33e1b09541b",
+      "build_sha256": "ef2572f6ac923c4b658d8f71c3f2ef777655999c378ee65c0604e3b712a1509f",
+      "gap_sha256": "275bf398550593febf7a837c4d0d68fe6cada3366494175209bd4e48763c55b9",
+      "models": [
+        {
+          "path": "cases/a01-boundary-exception/interpretations/open-prefix-tree/Model.lean",
+          "sha256": "161ca53ee846a1a966128b550aab4e9591a8265966089cb73db655f03fcf72ad",
+          "strict_compile": true,
+          "diagnostic": ""
+        },
+        {
+          "path": "cases/a01-boundary-exception/interpretations/seal-and-enumeration/Model.lean",
+          "sha256": "504cd9d4589e3afcd73f65ffb4eb4d23c5e56fa7f9cf51ab025c4c650230cfa2",
+          "strict_compile": true,
+          "diagnostic": ""
+        }
+      ]
+    },
+    {
+      "case": "a02-masculine-exception",
+      "source_sha256": "8eeb3814270ede88386c63ec7e2c98c38acf2a43f1be2c3fc33826d98878bbf4",
+      "build_sha256": "58e7132cc7a3dc7893c5d455449ed2285f2bf03095566cff593093d4c8ab16be",
+      "gap_sha256": "5b97c2efe17b286ab7517fd24c55cd09bcd0eab2e1532e29bd0e3e4ff3322ad1",
+      "models": [
+        {
+          "path": "cases/a02-masculine-exception/interpretations/domain-and-default/Model.lean",
+          "sha256": "bd7a531da7150f63c441b2f88143d34763eb7bc0c96da44303b77fd807026649",
+          "strict_compile": true,
+          "diagnostic": ""
+        }
+      ]
+    },
+    {
+      "case": "a03-sexual-nonrapport",
+      "source_sha256": "264d8322e2e951185fb2e991340878b43c12ee149cef06f8b7b67628b732d504",
+      "build_sha256": "c69d425b6515e4208d1936b10de2cf5285f53519a443e6c653c31d8012f919e9",
+      "gap_sha256": "1030f67770698f6f54edd37d2cb427f5845db84b761ebe9b71fea10bacccb3f5",
+      "models": [
+        {
+          "path": "cases/a03-sexual-nonrapport/interpretations/equivariant-pairing/Model.lean",
+          "sha256": "56397daa564c3801a98423a179dda4ca994999ee9e9b6e7a4ac5b136de3c706e",
+          "strict_compile": true,
+          "diagnostic": ""
+        },
+        {
+          "path": "cases/a03-sexual-nonrapport/interpretations/opening-and-encounter/Model.lean",
+          "sha256": "fa27ae7123739c37bec245f965265487d4069976667a65df5b093368cc8536b1",
+          "strict_compile": true,
+          "diagnostic": ""
+        }
+      ]
+    },
+    {
+      "case": "a04-four-discourses",
+      "source_sha256": "2556d8e85b899c68658a4e30e6f419802a04842d8e6dee71071b0531cd8e2f9b",
+      "build_sha256": "f226faf451071dd39d851ffbbf195f4452e7a1e6167da8172c689546fa815dbc",
+      "gap_sha256": "5565e8ffcc82cdd289a0b03f4bc5c6cf101002e9bd1427222989d0ce1cb0faf6",
+      "models": [
+        {
+          "path": "cases/a04-four-discourses/interpretations/fixed-grid/Model.lean",
+          "sha256": "012f4347b5dd0db2761ed5683173af3b4678ce014395bef229a7de0b9313c45c",
+          "strict_compile": true,
+          "diagnostic": ""
+        }
+      ]
+    },
+    {
+      "case": "a05-analyst-discourse",
+      "source_sha256": "ad7029b2fdcf49619bd82cb091dde67e0bf39a9ad5a98179e13721b3aaf96ee7",
+      "build_sha256": "bc0ad8781f13c070e1630ab7ea8d2a1b9031bf4e4cec946331c51ec85e2c6fc3",
+      "gap_sha256": "e5c2363470cd483073b9692994ac4421d507c94748e4d7239adf78fa0f8a1eb6",
+      "models": [
+        {
+          "path": "cases/a05-analyst-discourse/interpretations/speaker-and-layout/Model.lean",
+          "sha256": "00616199253293d4c20432fefafcbaa8a0af9f1672f617f54e32a95e7f5873ab",
+          "strict_compile": true,
+          "diagnostic": ""
+        }
+      ]
+    },
+    {
+      "case": "a06-half-said-truth",
+      "source_sha256": "fe7d44ebdc3c60afb261aebc96b50bb41b76b15d2f035bfc5fa5a66dac333c0a",
+      "build_sha256": "f98d54ee0c6793383f81db295160e68426c8a39af26110a160483971acd6ea4e",
+      "gap_sha256": "bdfe1b80b30371a2c69c286c3a7f924858f4196f05af94905e5aebd109a6961b",
+      "models": [
+        {
+          "path": "cases/a06-half-said-truth/interpretations/nested-use/Model.lean",
+          "sha256": "23b96f9105691abe838c2e59104a29bd7ae101a95832f27a2a242f039d17ddc2",
+          "strict_compile": true,
+          "diagnostic": ""
+        },
+        {
+          "path": "cases/a06-half-said-truth/interpretations/reserved-direction/Model.lean",
+          "sha256": "5f86f843644b6832430cfe750ba09e62cc7e897c47eefd1986573cf612416134",
+          "strict_compile": true,
+          "diagnostic": ""
+        }
+      ]
+    },
+    {
+      "case": "a07-signifier-represents",
+      "source_sha256": "ca7a8bea653aa266f588bdd39d57b1539fb03e772325a7e9b5137622befcb1da",
+      "build_sha256": "aababab62a53af7391b0d8b1cdc66de50eb156b14b7a4521c366d725f8dc2d74",
+      "gap_sha256": "455778f485e6b4e7c1fc9df7f8b85cd236ccc2a46a251d43370d5433b9d13b2c",
+      "models": [
+        {
+          "path": "cases/a07-signifier-represents/interpretations/chain-and-roster/Model.lean",
+          "sha256": "27870021dfba6b93ff2a78932842f774db1e75be1d5ddacc165aa2685f571157",
+          "strict_compile": true,
+          "diagnostic": ""
+        }
+      ]
+    },
+    {
+      "case": "b01-mirror-stage",
+      "source_sha256": "7218614fae0e1c5bf12abe159ee8c41a32eddbdcaffe9628f4e5cac628ebdf95",
+      "build_sha256": "6c2b758b98ac286d84e6d14542358a478bcd4e71d46ce73712960c1df46701c5",
+      "gap_sha256": "29a3ac6b855b8a2b3c67feff1885aabca18ffc4da90890448edb40a1bcee9f40",
+      "models": [
+        {
+          "path": "cases/b01-mirror-stage/interpretations/offline-transfer/Model.lean",
+          "sha256": "70b5f82936b0d145d86f81b3984dff47fcc6b1013c1f492fe6cdb31ee6aa8d8a",
+          "strict_compile": true,
+          "diagnostic": "'TransferB01.matchedHistory' does not depend on any axioms\n'TransferB01.onlineCorrect' does not depend on any axioms\n'TransferB01.exactSeparation' depends on axioms: [propext]\n'TransferB01.transferCorrectIff' depends on axioms: [propext]\n'TransferB01.roteControl' does not depend on any axioms\n'TransferB01.removePairing' does not depend on any axioms\n'TransferB01.pairedComparison' depends on axioms: [propext]"
+        },
+        {
+          "path": "cases/b01-mirror-stage/interpretations/withdraw-support/Model.lean",
+          "sha256": "2eab92cdbd635a93a8fb75f282bb765112220e2478c9702fbbcf1c70c81fc22e",
+          "strict_compile": true,
+          "diagnostic": "'MirrorB01.exactGap' depends on axioms: [propext]\n'MirrorB01.noHiddenSupport' does not depend on any axioms\n'MirrorB01.noOneFrameRule' does not depend on any axioms\n'MirrorB01.indistinguishableCourses' does not depend on any axioms"
+        }
+      ]
+    },
+    {
+      "case": "b02-retroactive-punctuation",
+      "source_sha256": "96eb361d9f489fd0913007c9ba3db8ea18d40a56376b5c16796fddbb496d4361",
+      "build_sha256": "44e2de8518e69f36f5ca8a4932c04e3b10cc69d4b5d3730ca667229626f8249f",
+      "gap_sha256": "fa8d7ffb212b2da0f60ea3df8437c4cc7a84b10bad1c95246849df156a5deefd",
+      "models": [
+        {
+          "path": "cases/b02-retroactive-punctuation/interpretations/parse-forest/Model.lean",
+          "sha256": "6e5b7f9b4d4b5119938fd44c96338c89f810794f7e28c10530610ba617d86da7",
+          "strict_compile": true,
+          "diagnostic": "'PunctuationB02.filterOnly' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PunctuationB02.bothOpen' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PunctuationB02.noEarlyCommitment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PunctuationB02.lateRule' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PunctuationB02.lateUnique' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PunctuationB02.dropLexicon' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        },
+        {
+          "path": "cases/b02-retroactive-punctuation/interpretations/public-commitment/Model.lean",
+          "sha256": "b063256c3263ff37cc6f7a43b4c09f8736383d7b4f59c99602c0571d1601c50d",
+          "strict_compile": true,
+          "diagnostic": "'CommitmentB02.overlap' does not depend on any axioms\n'CommitmentB02.sixthOrEnd' depends on axioms: [propext]\n'CommitmentB02.errorOrRevision' does not depend on any axioms\n'CommitmentB02.forcedCorrectRevises' does not depend on any axioms\n'CommitmentB02.deferredCorrect' depends on axioms: [propext]\n'CommitmentB02.deferredNeverRevises' depends on axioms: [propext, Quot.sound]\n'CommitmentB02.sameEndDifferentHistory' depends on axioms: [propext, Quot.sound]"
+        }
+      ]
+    },
+    {
+      "case": "b03-need-demand-desire",
+      "source_sha256": "e78584720eae374db19c7ac723557a19b31ed2ef9d83543918081ee0088fdc68",
+      "build_sha256": "2b8b55c8e46669df09f8c8b2360db846cec1724a10eb5c77434cf536cdf19232",
+      "gap_sha256": "df863db9f4e175a2c37dded619e4cdbefe13e5d34ab2665dafacb1cd1a7009ec",
+      "models": [
+        {
+          "path": "cases/b03-need-demand-desire/interpretations/reversed-offers/Model.lean",
+          "sha256": "784a1a003569e4a8d03dc2076ab6a5ba95e55c8557a5f22e27ef83d579ec7f3f",
+          "strict_compile": true,
+          "diagnostic": "'OfferB03.supplyDoesNotSettle' does not depend on any axioms\n'OfferB03.oneTrialAlwaysFits' does not depend on any axioms\n'OfferB03.exactCriterion' depends on axioms: [propext]\n'OfferB03.whatCoarseningCosts' depends on axioms: [propext]"
+        }
+      ]
+    },
+    {
+      "case": "b04-metaphor-metonymy",
+      "source_sha256": "387caadd6cfbeec2ae741263181d45b744c60ac58c01b0a727715ec093337517",
+      "build_sha256": "bf5ff049101f42785951061dd3109508144bd004358d8cc8f52c1b605440a359",
+      "gap_sha256": "1dab533a09e9f1121f98a88037be5316491f33fe823ca12fe260cf2fe4e2a912",
+      "models": [
+        {
+          "path": "cases/b04-metaphor-metonymy/interpretations/cursor-and-slot/Model.lean",
+          "sha256": "a7947daa62577fae71e5e9ce9cd642e1fd05d8efd062e944e5e10691c7fc8b59",
+          "strict_compile": true,
+          "diagnostic": "'EditingB04.sameFocus' does not depend on any axioms\n'EditingB04.readingLeavesText' depends on axioms: [propext]\n'EditingB04.writtenSubjects' does not depend on any axioms\n'EditingB04.exactChange' depends on axioms: [propext, Quot.sound]\n'EditingB04.recoverInThisGraph' depends on axioms: [propext]\n'EditingB04.roundTrip' depends on axioms: [propext, Quot.sound]"
+        }
+      ]
+    },
+    {
+      "case": "b05-object-cause",
+      "source_sha256": "ea315050c916660b3877c329fa735314f68669b33c026703ec7dcd03e1ffdcbe",
+      "build_sha256": "8fc5af15ed188f586800db1ae11a2b3c1333fcb5ff192fd525285adfac377a03",
+      "gap_sha256": "4e9ba2d524259d7e1fd36329a03d1b101a47832d66fa15396bdb1e34314080a9",
+      "models": [
+        {
+          "path": "cases/b05-object-cause/interpretations/substitute-first/Model.lean",
+          "sha256": "f50359568fa57806034941943fb9bffe7febff3b6da4387f2ba34c6dd3d494dd",
+          "strict_compile": true,
+          "diagnostic": "'SupportB05.exactResponse' does not depend on any axioms\n'SupportB05.targetInsufficient' does not depend on any axioms\n'SupportB05.stoppingIdentifies' depends on axioms: [propext]\n'SupportB05.persistingAmbiguous' does not depend on any axioms\n'SupportB05.stableConditionNewTarget' does not depend on any axioms\n'SupportB05.twoProbesRecover' does not depend on any axioms"
+        }
+      ]
+    },
+    {
+      "case": "b06-alienation-forced-choice",
+      "source_sha256": "48a349687a3dc6c46986c020a1dc5b466b71510e207eecf8e5e0cf4d798098ab",
+      "build_sha256": "4650457191f484c2b962e83b1210bf75ced972abd62f6124e48e7eeefc10710f",
+      "gap_sha256": "079e904c4d3122555fc66cdcb3200ed1ddaa317151923a4561fa8c075909fcce",
+      "models": [
+        {
+          "path": "cases/b06-alienation-forced-choice/interpretations/dependency-pruning/Model.lean",
+          "sha256": "887b86c7f6704ef9fc6c87992effbefe31b2485159395c14fb27e0dcfbae9b17",
+          "strict_compile": true,
+          "diagnostic": "'ChoiceB06.keepSupported' does not depend on any axioms\n'ChoiceB06.greatest' does not depend on any axioms\n'ChoiceB06.onePassCanFail' does not depend on any axioms\n'ChoiceB06.lossesByEdge' depends on axioms: [propext]\n'ChoiceB06.detachedKeepsBothOptionsIntact' depends on axioms: [propext]"
+        }
+      ]
+    },
+    {
+      "case": "b07-separation-lack",
+      "source_sha256": "0fd6663445821d22a8fcbfb9370a7a886ef00ae2dde0cb2fcb96e2a923edbbc1",
+      "build_sha256": "746e95e5a630bb6ca22b817c4f434499b9a8f45164d06917d6baab1f7d3a62ef",
+      "gap_sha256": "1dd6df7d5ff677de264b1f5bc47b0fdeb9e03ba40abb4acf54f87d31e8a36768",
+      "models": [
+        {
+          "path": "cases/b07-separation-lack/interpretations/directed-probe/Model.lean",
+          "sha256": "8224748eeb79b20f0771edb8dc4af37609366836942eb70c69e24cdb2b44b01a",
+          "strict_compile": true,
+          "diagnostic": "'SeparationB07.toggle' depends on axioms: [propext]\n'SeparationB07.readout' depends on axioms: [propext]\n'SeparationB07.eraseDirection' depends on axioms: [propext]\n'SeparationB07.controlledContrast' depends on axioms: [propext]\n'SeparationB07.noUnlabelledRule' depends on axioms: [propext, Quot.sound]"
+        }
+      ]
+    },
+    {
+      "case": "c01-subject-supposed-to-know",
+      "source_sha256": "0e6685b1d6953f95ce0f9daf1509d782ae6a0f2277e6de4e4e862d910bce6f88",
+      "build_sha256": "150fa60778972d3ad30f873bec91411e7a3979c57886da1c55e1ed422661ebd4",
+      "gap_sha256": "7725e6d721c4ee842f6702a49d72bad97e1903f45e6d9c1b10244ec3019e17e9",
+      "models": [
+        {
+          "path": "cases/c01-subject-supposed-to-know/interpretations/position-and-attribution/Model.lean",
+          "sha256": "02509b81c6f7eb48d058881cb1d273fdc395d77a7cacb69bf7f9419f59e1877b",
+          "strict_compile": true,
+          "diagnostic": "'C01.singleOffer' does not depend on any axioms\n'C01.noEndorsementReader' does not depend on any axioms\n'C01.bounded' depends on axioms: [propext]\n'C01.noHitReader' depends on axioms: [propext]\n'C01.outsideFixed' depends on axioms: [propext]\n'C01.threeRecords' depends on axioms: [propext]\n'C01.overlapVariable' depends on axioms: [propext]"
+        }
+      ]
+    },
+    {
+      "case": "c02-repetition-not-reproduction",
+      "source_sha256": "44e1f175749cf6c09f48fd8b176859dd8a0295e51a39ebce5afc6d1691a12317",
+      "build_sha256": "dbb390e056a3b145ce419de6911042da07c11a94db147138947960d140958044",
+      "gap_sha256": "fc53322cddeba8ad08cc84cb7409474843036fdb75654d3173d1b324a746c4ec",
+      "models": [
+        {
+          "path": "cases/c02-repetition-not-reproduction/interpretations/trajectory-and-evidence/Model.lean",
+          "sha256": "96c7405f04b8de9a0d20dfeb39fd1c0bff1194182a733a80eb1f0eb83ea49d4b",
+          "strict_compile": true,
+          "diagnostic": "'C02R.propagate' does not depend on any axioms\n'C02R.allPairsStillFail' depends on axioms: [propext]\n'C02R.sameChronology' does not depend on any axioms\n'C02R.idempotent' does not depend on any axioms\n'C02R.visibleGate' depends on axioms: [propext]\n'C02R.visibleCover' depends on axioms: [propext]\n'C02R.unmask' depends on axioms: [propext]\n'C02R.exactEvidence' depends on axioms: [propext]\n'C02R.recognitionOrder' depends on axioms: [propext]"
+        },
+        {
+          "path": "cases/c02-repetition-not-reproduction/interpretations/unanswered-turns/Model.lean",
+          "sha256": "e8860733af3f2d008007c0ddd2a2f96dfe40d2fa32a9bd8664f1a94163b7d4de",
+          "strict_compile": true,
+          "diagnostic": "'C02.unrelated' does not depend on any axioms\n'C02.differentSurface' does not depend on any axioms\n'C02.recited' does not depend on any axioms\n'C02.both' does not depend on any axioms\n'C02.closingChangesResult' does not depend on any axioms\n'C02.noSurfaceReader' does not depend on any axioms\n'C02.driftingGate' does not depend on any axioms"
+        }
+      ]
+    },
+    {
+      "case": "c03-anxiety-object",
+      "source_sha256": "aae269616bc93498998860665402b4f74c0d7a5d4accfb89629b89ed83957813",
+      "build_sha256": "07eb5584eb48a1763847f34e10ca4603fab915d55f4b161b1e9582822fc730ee",
+      "gap_sha256": "05ece56147b74f3a0de7ae3d4c5ad9c4f8fba59cff8390f7d9e5b255d0c6e28d",
+      "models": [
+        {
+          "path": "cases/c03-anxiety-object/interpretations/observable-witness/Model.lean",
+          "sha256": "8a73ae684036b7112de4aedbe286613feeb06edf707977eb643beb9caf5a9579",
+          "strict_compile": true,
+          "diagnostic": "'C03.finer' does not depend on any axioms\n'C03.collision' does not depend on any axioms\n'C03.oneInEveryWorld' does not depend on any axioms\n'C03.exactClue' does not depend on any axioms\n'C03.beforeAndAfter' does not depend on any axioms\n'C03.irrelevantDetail' does not depend on any axioms\n'C03.distinctRelations' does not depend on any axioms"
+        }
+      ]
+    },
+    {
+      "case": "c04-acting-out-address",
+      "source_sha256": "642562e9f4442a81721a8f2c02bf06fb95ec7f490472a13814de8714cbe7830b",
+      "build_sha256": "2e3cdbad620088fa0116a1f95f3671bb7a333765d2688f81cb57e9671983f190",
+      "gap_sha256": "8aaabf9b977597b9585e1476db2295c9dda27d37d087e8d6a44f571f23a5b09d",
+      "models": [
+        {
+          "path": "cases/c04-acting-out-address/interpretations/stage-route/Model.lean",
+          "sha256": "fa7ed4822dede5dc2bbc796b92d7b8f25ceaf79adb200c05935db8b1acbf3190",
+          "strict_compile": true,
+          "diagnostic": "'C04.uptakeNeedsRoute' does not depend on any axioms\n'C04.routeSwitch' depends on axioms: [propext]\n'C04.applauseControl' does not depend on any axioms\n'C04.noRouteReader' depends on axioms: [propext]\n'C04.uptakeSwitch' does not depend on any axioms\n'C04.noUptakeReader' does not depend on any axioms"
+        }
+      ]
+    },
+    {
+      "case": "c05-foreclosure-vs-repression",
+      "source_sha256": "238fb70c899bc60a87faded502416e77253f841c0358688b1ce15e88c8652371",
+      "build_sha256": "0610902d8c57c8a5a908a0b9b572b013eebd381de33a1359660a5d3103400064",
+      "gap_sha256": "c7ec6762cdf92596307cd089c9eab6750b61dd7c26fe822b9ea386c6bfe7d227",
+      "models": [
+        {
+          "path": "cases/c05-foreclosure-vs-repression/interpretations/entry-and-return/Model.lean",
+          "sha256": "75e21046a512c89eaea0fcd2d2281f6fe9344ff8b6ee490e2bc8c05253341531",
+          "strict_compile": true,
+          "diagnostic": "'C05.stepPreserves' depends on axioms: [propext]\n'C05.archive' depends on axioms: [propext]\n'C05.denialNeedsEntry' depends on axioms: [propext]\n'C05.entrySplit' depends on axioms: [propext]\n'C05.recovery' depends on axioms: [propext]\n'C05.sameAbsence' depends on axioms: [propext]\n'C05.absenceFails' depends on axioms: [propext]\n'C05.noReturnFromLog' depends on axioms: [propext]"
+        }
+      ]
+    },
+    {
+      "case": "c06-borromean",
+      "source_sha256": "a3737e5df3d63f2991dc1b4e882e9e2dca7e7d301fe33bdc245e755e13dc609e",
+      "build_sha256": "73c56f08ff6f5609b2e329dfb08737b31cfacfbfa4ee28fb7eb7c7987bc95c43",
+      "gap_sha256": "47d21b767ee7425d63a5c0678c019981c7046029b09bac84657156f6792a9ed0",
+      "models": [
+        {
+          "path": "cases/c06-borromean/interpretations/directed-release/Model.lean",
+          "sha256": "d5b885294dac2635ca29e904cba59f35a4206b0bd9840f0a7aca1cc88ecfee66",
+          "strict_compile": true,
+          "diagnostic": "'C06R.fullOrders' depends on axioms: [propext]\n'C06R.forcedOrders' depends on axioms: [propext]\n'C06R.freeIff' depends on axioms: [propext, Quot.sound]\n'C06R.whatPairsSee' depends on axioms: [propext]\n'C06R.blockedButReleasable' depends on axioms: [propext]\n'C06R.afterBlue' depends on axioms: [propext]\n'C06R.sameProjection' depends on axioms: [propext]\n'C06R.noReader' depends on axioms: [propext]\n'C06R.mutualFailure' depends on axioms: [propext]\n'C06R.all64' depends on axioms: [propext]"
+        },
+        {
+          "path": "cases/c06-borromean/interpretations/surviving-bonds/Model.lean",
+          "sha256": "8dfe41cf626944b772d0935cb378cc8eebaf50ec2528e8c79bb82a2fa672ed44",
+          "strict_compile": true,
+          "diagnostic": "'C06.afterCut' does not depend on any axioms\n'C06.persists' does not depend on any axioms\n'C06.cannotSeeTriple' depends on axioms: [propext]\n'C06.discardTriples' depends on axioms: [propext]\n'C06.exactCriterion' depends on axioms: [propext]\n'C06.allFreeCounterexample' depends on axioms: [propext]\n'C06.oneCutInsufficient' does not depend on any axioms"
+        }
+      ]
+    },
+    {
+      "case": "c07-sinthome-repair",
+      "source_sha256": "9f0d75ed1714cc95a8620ceac42eb849859f8283ac162449dc9c984edb498943",
+      "build_sha256": "f7daf8e7171f3a1b89cb7f34abaf79db3260839d1a6c3cb04f8b73b8fe4e1609",
+      "gap_sha256": "1554bbf4b1cc5918604df2a4039e2621ecf26b9024cf6e75adf038512fb31904",
+      "models": [
+        {
+          "path": "cases/c07-sinthome-repair/interpretations/exchange-of-roles/Model.lean",
+          "sha256": "b3d1221eb057d63c673427c1c44afa92db8a281a425f547c98ed8a18aa7ded50",
+          "strict_compile": true,
+          "diagnostic": "'C07.twice' does not depend on any axioms\n'C07.reflRoles' does not depend on any axioms\n'C07.preservesExchange' does not depend on any axioms\n'C07.differentSymmetries' depends on axioms: [propext]\n'C07.incompatible' depends on axioms: [propext]\n'C07.incompatibleRev' depends on axioms: [propext]\n'C07.everyRepairRetains' does not depend on any axioms\n'C07.twoClasses' depends on axioms: [propext]\n'C07.scopeCriterion' depends on axioms: [propext]\n'C07.alternatives' depends on axioms: [propext]\n'C07.erasingDirection' does not depend on any axioms"
+        },
+        {
+          "path": "cases/c07-sinthome-repair/interpretations/roles-without-a-table/Model.lean",
+          "sha256": "d4b35c7ffb79c7ef5068bf438bc770588b44fdbe24dd2caad5489c472fc670cb",
+          "strict_compile": true,
+          "diagnostic": "'C07R.undo' does not depend on any axioms\n'C07R.identity' does not depend on any axioms\n'C07R.reverse' does not depend on any axioms\n'C07R.compose' does not depend on any axioms\n'C07R.exchangePreserved' does not depend on any axioms\n'C07R.loopPreserved' does not depend on any axioms\n'C07R.crossEdges' does not depend on any axioms\n'C07R.diagonal' does not depend on any axioms\n'C07R.equivalentIff' does not depend on any axioms\n'C07R.lowerBound' does not depend on any axioms\n'C07R.exactCount' does not depend on any axioms\n'C07R.noLoopsSuffice' does not depend on any axioms\n'C07R.fitsReading' does not depend on any axioms\n'C07R.threeClasses' does not depend on any axioms"
+        }
+      ]
+    }
+  ]
+}

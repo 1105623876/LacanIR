@@ -1,0 +1,21 @@
+{
+  "frozen_sha256": "c604efac883a026167590b674da01ef961595bb0b270b698df635b4b240d25c5",
+  "parts": [
+    "shared/SymbolicSite.lean.inc",
+    "interpretations/only-own-enunciation/Rule.lean.inc",
+    "interpretations/own-enunciation-suffices/Rule.lean.inc",
+    "comparison/Consequences.lean.inc",
+    "interpretations/only-own-enunciation/Witnesses.lean.inc",
+    "comparison/ExternalControl.lean.inc"
+  ],
+  "audit": [
+    "NoMeta.noExternal",
+    "NoMeta.coverageIff",
+    "NoMeta.uniformIff",
+    "NoMeta.viaBridge",
+    "NoMeta.Example.split",
+    "NoMeta.Example.missing",
+    "NoMeta.Example.insideOnly",
+    "NoMeta.Example.outsideOnly"
+  ]
+}

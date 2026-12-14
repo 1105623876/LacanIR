@@ -1,0 +1,42 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+
+capitalist-discourse: frozen SHA-256 42d7987086d1e9ac2e60872e6dcf0a9f204efc9528adca28ccae738dde433ed2
+'Circulation.fourCycle' does not depend on any axioms
+'Circulation.freeDiagram' does not depend on any axioms
+'Circulation.spendDiagram' does not depend on any axioms
+'Circulation.sameVisibleSteps' does not depend on any axioms
+'Circulation.freeInfinite' does not depend on any axioms
+'Circulation.freeNeverStuck' does not depend on any axioms
+'Circulation.spendStuckIff' does not depend on any axioms
+'Circulation.spendWalk' does not depend on any axioms
+'Circulation.spendStops' does not depend on any axioms
+'Circulation.oneLap' does not depend on any axioms
+'Circulation.balance' does not depend on any axioms
+'Circulation.maximalLength' does not depend on any axioms
+'Circulation.spendNoInfinite' does not depend on any axioms
+'Circulation.diagramInsufficient' does not depend on any axioms
+
+no-meta-guarantor: frozen SHA-256 c604efac883a026167590b674da01ef961595bb0b270b698df635b4b240d25c5
+'NoMeta.noExternal' does not depend on any axioms
+'NoMeta.coverageIff' does not depend on any axioms
+'NoMeta.uniformIff' does not depend on any axioms
+'NoMeta.viaBridge' does not depend on any axioms
+'NoMeta.Example.split' does not depend on any axioms
+'NoMeta.Example.missing' does not depend on any axioms
+'NoMeta.Example.insideOnly' does not depend on any axioms
+'NoMeta.Example.outsideOnly' does not depend on any axioms
+
+not-all: frozen SHA-256 9caa7c88e4ee5825c237e14dd15079c5015643496b361a21b88c00b20160212a
+'Literal.pointwise' does not depend on any axioms
+'Literal.incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kripke.pointwise' does not depend on any axioms
+'Kripke.finiteList' does not depend on any axioms
+'Kripke.finiteDomain' does not depend on any axioms
+'Kripke.terminalFuture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kripke.Chain.eventually' does not depend on any axioms
+'Kripke.Chain.noEx' does not depend on any axioms
+'Kripke.Chain.pending' does not depend on any axioms
+'Kripke.Chain.neverAll' does not depend on any axioms
+'Kripke.Chain.notAllForced' does not depend on any axioms
+'Kripke.Chain.pair' does not depend on any axioms
+'Kripke.Chain.shiftFails' does not depend on any axioms

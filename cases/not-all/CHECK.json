@@ -1,0 +1,23 @@
+{
+  "frozen_sha256": "9caa7c88e4ee5825c237e14dd15079c5015643496b361a21b88c00b20160212a",
+  "parts": [
+    "shared/Prelude.lean.inc",
+    "interpretations/classical-literal/Model.lean",
+    "interpretations/constructive-kripke/Model.lean"
+  ],
+  "audit": [
+    "Literal.pointwise",
+    "Literal.incompatible",
+    "Kripke.pointwise",
+    "Kripke.finiteList",
+    "Kripke.finiteDomain",
+    "Kripke.terminalFuture",
+    "Kripke.Chain.eventually",
+    "Kripke.Chain.noEx",
+    "Kripke.Chain.pending",
+    "Kripke.Chain.neverAll",
+    "Kripke.Chain.notAllForced",
+    "Kripke.Chain.pair",
+    "Kripke.Chain.shiftFails"
+  ]
+}
