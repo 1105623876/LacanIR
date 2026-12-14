@@ -1,6 +1,6 @@
 # 说出全部记录的那一次，算在里面吗？
 
-[法文与翻译决定](#法文与翻译决定) · [第一组跨案例实验](cross-case.zh.md) · [旧的极限模型](../experiments/HalfSaying.lean)
+[法文与翻译决定](#法文与翻译决定) · [第一组跨案例实验](cross-case.zh.md) · [旧的极限模型](../experiments/cross-case/HalfSaying.lean)
 
 假设每一页都准确交代前一页怎样被使用。现在，整份无限档案就在眼前。有人说「以上就是全部」。
 
@@ -32,19 +32,19 @@ flowchart TD
 
 | 原先设想的箭头 | 对照结果 | 证明入口 |
 |---|---|---|
-| 言说与所说有别 → 关于言说的言说仍是言说 | 区分类型尚不保证每个评论都有一次实际发生。增加评论构造后可以实现 | [typingAlone、enactedHere](../experiments/Authority.lean) |
-| 评论也是言说 → 真理只能半说 | 隐去本次方式时有两个无法区分的事件，署明方式后完整可辨。只检验了「半说」的一种信息解释 | [omitted、selfDescription](../experiments/Acts.lean) |
-| 评论也是言说 → 无最终元语言 | 允许指名时两句就能互评，其中一句可以提及两者。若要求生成时实际纳入全部事件，则结构归纳排除了这种最终报告 | [internalSummary、localButNotFinal](../experiments/Authority.lean) |
-| 无最终元语言 → 没有大他者的大他者 | 若「元」专指可说而在场外，封闭性足够。若指一份覆盖全部事件的报告，换一个场的边界便有反例 | [noOutside、relativeOutside](../experiments/Authority.lean) |
-| 没有场外担保者 → 例外构成全体 | 无法直接推出。封闭的场既不指定何为全体，也不指定例外。依赖生成材料的报告提供了一条较弱的独立路径 | [closedWithAll](../experiments/Authority.lean) · [outside、indispensable](../experiments/Boundary.lean) |
-| 没有场外担保者 → 无例外且非全 | 同一封闭场可以容纳一个终止阶段，也可以使用恒真谓词。需要另行指定事件、谓词和量词域 | [closedWithException、closedWithAll](../experiments/Authority.lean) |
-| 无例外 → 非全 | 对严格生成材料，「非全」本来就成立。改问所有事件能否共同到场，才得到有区分力的依赖 | [notAll](../experiments/Provenance.lean) · [link](../experiments/Whole.lean) |
+| 言说与所说有别 → 关于言说的言说仍是言说 | 区分类型尚不保证每个评论都有一次实际发生。增加评论构造后可以实现 | [typingAlone、enactedHere](../experiments/enunciation/Authority.lean) |
+| 评论也是言说 → 真理只能半说 | 隐去本次方式时有两个无法区分的事件，署明方式后完整可辨。只检验了「半说」的一种信息解释 | [omitted、selfDescription](../experiments/enunciation/Acts.lean) |
+| 评论也是言说 → 无最终元语言 | 允许指名时两句就能互评，其中一句可以提及两者。若要求生成时实际纳入全部事件，则结构归纳排除了这种最终报告 | [internalSummary、localButNotFinal](../experiments/enunciation/Authority.lean) |
+| 无最终元语言 → 没有大他者的大他者 | 若「元」专指可说而在场外，封闭性足够。若指一份覆盖全部事件的报告，换一个场的边界便有反例 | [noOutside、relativeOutside](../experiments/enunciation/Authority.lean) |
+| 没有场外担保者 → 例外构成全体 | 无法直接推出。封闭的场既不指定何为全体，也不指定例外。依赖生成材料的报告提供了一条较弱的独立路径 | [closedWithAll](../experiments/enunciation/Authority.lean) · [outside、indispensable](../experiments/enunciation/Boundary.lean) |
+| 没有场外担保者 → 无例外且非全 | 同一封闭场可以容纳一个终止阶段，也可以使用恒真谓词。需要另行指定事件、谓词和量词域 | [closedWithException、closedWithAll](../experiments/enunciation/Authority.lean) |
+| 无例外 → 非全 | 对严格生成材料，「非全」本来就成立。改问所有事件能否共同到场，才得到有区分力的依赖 | [notAll](../experiments/enunciation/Provenance.lean) · [link](../experiments/enunciation/Whole.lean) |
 
 ## 1. 从发生开始
 
-[Acts.lean](../experiments/Acts.lean) 只给两种构造。可以有一次初始言说，也可以引用已有的言说作出一次报告。报告可重复引用同一项，也可以接收以自然数索引的整列输入，用来测试极限。每个构造有两种实现方式，方便构造保持材料不变的对照。
+[Acts.lean](../experiments/enunciation/Acts.lean) 只给两种构造。可以有一次初始言说，也可以引用已有的言说作出一次报告。报告可重复引用同一项，也可以接收以自然数索引的整列输入，用来测试极限。每个构造有两种实现方式，方便构造保持材料不变的对照。
 
-写作 `x ≺ y` 表示 x 直接或间接参与了 y 的生成。它记录依赖，不度量钟表时间。Lean 从构造归纳证明传递性和 `¬(x ≺ x)`。后者用到了归纳类型的良基性。若允许循环生成，证明会失去依据。抽象定理在 [Provenance.lean](../experiments/Provenance.lean) 中把这两条性质显式列为前提。
+写作 `x ≺ y` 表示 x 直接或间接参与了 y 的生成。它记录依赖，不度量钟表时间。Lean 从构造归纳证明传递性和 `¬(x ≺ x)`。后者用到了归纳类型的良基性。若允许循环生成，证明会失去依据。抽象定理在 [Provenance.lean](../experiments/enunciation/Provenance.lean) 中把这两条性质显式列为前提。
 
 一个事件能在自己的说明上签名吗？能。保留全部输入，再署明当次方式，`selfDescription` 足以唯一确定这个事件，仍然不能让它成为自己的生成材料。同一组输入、同一种方式在这个模型中只产生一个结构值。若要区分两次内容和方式都相同的实际发言，还需要事件标识。
 
@@ -52,7 +52,7 @@ flowchart TD
 
 ## 2. ω 的三种命运
 
-[旧实验](../experiments/HalfSaying.lean) 中，ω 能取得全部有限页，自身没有用法索引。[Omega.lean](../experiments/Omega.lean) 另造一个事件 `summit`，它的输入正好是全部有限言说。先只允许这些事件及这一份总报告，再允许它成为新报告的材料。
+[旧实验](../experiments/cross-case/HalfSaying.lean) 中，ω 能取得全部有限页，自身没有用法索引。[Omega.lean](../experiments/enunciation/Omega.lean) 另造一个事件 `summit`，它的输入正好是全部有限言说。先只允许这些事件及这一份总报告，再允许它成为新报告的材料。
 
 | 在 ω 处检验 | 被量化的项 | 无永久例外 | 没有一次能把所有项当作既成材料 |
 |---|---|---|---|
@@ -81,7 +81,7 @@ flowchart TD
 若 t 强制 ∀x H(x)，则在 t，有 ¬M(x) 当且仅当 x = t。
 ```
 
-这里的「唯一」是相对于整个固定论域而言。[stoppedWhole](../experiments/Whole.lean) 给出了真实例子，ω 正好是这个唯一的例外。于是任何位置只要强制无永久例外，就排除了它的所有未来中出现这样的全体。
+这里的「唯一」是相对于整个固定论域而言。[stoppedWhole](../experiments/enunciation/Whole.lean) 给出了真实例子，ω 正好是这个唯一的例外。于是任何位置只要强制无永久例外，就排除了它的所有未来中出现这样的全体。
 
 **第三步。** 若任意两个位置都能抵达一个共同位置，反方向也成立。设从 w 开始，x 永远不能成为材料。任选 y，先将 w 与 y 汇合，再与 x 汇合。最后的位置若严格晚于 x，就违反假设，所以它只能是 x 自身。故任意 y 都已在 x 到场，x 就是最大元。
 
@@ -90,13 +90,13 @@ flowchart TD
     ¬∃x ¬M(x)   ↔   ¬∀x H(x)
 ```
 
-[唯一例外、正向与逆向](../experiments/Whole.lean) 分别见 `uniqueException`、`noExceptionForbidsWhole`、`link`。这三条证明均不依赖额外公理，正向无需汇合。去掉汇合条件，两条互不相通的无限链给出反例，一条链上的事件永远不能进入另一条链，却没有任何最大元。
+[唯一例外、正向与逆向](../experiments/enunciation/Whole.lean) 分别见 `uniqueException`、`noExceptionForbidsWhole`、`link`。这三条证明均不依赖额外公理，正向无需汇合。去掉汇合条件，两条互不相通的无限链给出反例，一条链上的事件永远不能进入另一条链，却没有任何最大元。
 
-**这里使用了两个谓词。** 对同一谓词、同一论域的全称与反例，[原先的不相容证明](../experiments/Exception.lean) 依旧成立。此次建立的是两个由同一生成关系诱导的判断之间的依赖。它能否解释拉康的横线、阳具函数与性化位置，仍是开放的翻译问题。
+**这里使用了两个谓词。** 对同一谓词、同一论域的全称与反例，[原先的不相容证明](../experiments/cross-case/Exception.lean) 依旧成立。此次建立的是两个由同一生成关系诱导的判断之间的依赖。它能否解释拉康的横线、阳具函数与性化位置，仍是开放的翻译问题。
 
 ## 4. 谁从一开始就被算进「所有」？
 
-[Actual.lean](../experiments/Actual.lean) 保留相同的事件和生成关系，只改变每个位置的量词范围。可变论域在 w 只纳入已经到场的项，包括 w 自己。判断未来全称时使用各未来位置自己的论域。
+[Actual.lean](../experiments/enunciation/Actual.lean) 保留相同的事件和生成关系，只改变每个位置的量词范围。可变论域在 w 只纳入已经到场的项，包括 w 自己。判断未来全称时使用各未来位置自己的论域。
 
 | 要让每个位置都有「无例外」和严格材料意义的「非全」 | 经典元逻辑下的充要条件 |
 |---|---|
@@ -109,7 +109,7 @@ flowchart TD
 
 ## 5. 删掉例外，全体究竟失去了什么？
 
-[Boundary.lean](../experiments/Boundary.lean) 固定同一批有限言说 D，依次检查「每项都满足谓词」「存在一次把 D 恰好当作全部材料的报告」「做出某次特定报告的位置不可替代」。
+[Boundary.lean](../experiments/enunciation/Boundary.lean) 固定同一批有限言说 D，依次检查「每项都满足谓词」「存在一次把 D 恰好当作全部材料的报告」「做出某次特定报告的位置不可替代」。
 
 - 限定在有限言说与唯一总报告 ω 中，撤掉 ω 的报告资格，D 失去整体呈现。
 - 允许对同样材料作出另一种报告后，撤去 ω 仍可完整呈现 D。只要生成规则容许这样的替代，任何个别报告都可被替换。
@@ -120,7 +120,7 @@ flowchart TD
 
 ## 6. 为什么没有把权威、真理和生成顺序合并？
 
-[Authority.lean](../experiments/Authority.lean) 直接复用 [003 的保证关系](../cases/no-meta-guarantor/COMPARE.md)。
+[Authority.lean](../experiments/enunciation/Authority.lean) 直接复用 [003 的保证关系](../cases/no-meta-guarantor/COMPARE.md)。
 
 若一次权威陈述只能由产生它的那次言说作保，同时又要求作保者以原言说为既成材料，任何保证都将不可能。证明只需把「产生它的那一次」代回严格生成关系。这个冲突来自把作保解释成事后收录，不能据此断言拉康取消了一切保证。
 
@@ -128,7 +128,7 @@ flowchart TD
 
 ## 7. 如果每一条无限增长的序列都能被取得
 
-[Diagonal.lean](../experiments/Diagonal.lean) 问的是所有这样的序列。允许一次 ω 还远远不够。
+[Diagonal.lean](../experiments/enunciation/Diagonal.lean) 问的是所有这样的序列。允许一次 ω 还远远不够。
 
 假定每次发生都有严格后继，并且每条以自然数编号、逐步严格增长的链都在系统中有一个上界。上界无须最小。给出任何可数的候选报告清单，可以构造一次发生，既不等于清单里的任何一项，也没有进入其中任何一项的生成历史。
 
@@ -160,7 +160,7 @@ python3 experiments/check.py Whole
 
 拉康先把大他者定位为能指的场所，接着问权威陈述还能向哪个别的能指索取保证。由那个能指仍在这个场所内，他引出不能被说出的元语言和「没有大他者的大他者」。转录本紧接着的方括号注释没有用作拉康的前提。
 
-**决定一**　分别检查「无可说的场外位置」「无一次能覆盖全部言说的报告」和「无统一作保者」。前者可由场所封闭性推出。后两者涉及不同关系，见 [Authority.lean](../experiments/Authority.lean)。原文谈权威，给一句话作保与准确记录一次发生的区别直接影响定理。
+**决定一**　分别检查「无可说的场外位置」「无一次能覆盖全部言说的报告」和「无统一作保者」。前者可由场所封闭性推出。后两者涉及不同关系，见 [Authority.lean](../experiments/enunciation/Authority.lean)。原文谈权威，给一句话作保与准确记录一次发生的区别直接影响定理。
 
 ### 《科学与真理》
 
@@ -190,4 +190,4 @@ python3 experiments/check.py Whole
 
 前一处通过函数在特定参数处不运作来讨论例外，强调这个存在者限定并确认全称。后一处明确反对把非全读成找到某个对函数说不的主体，并将没有存在者为函数划界与无法保证一个全体联系起来。
 
-**决定五**　把「已在场」和「已作为材料进入当前报告」分别形式化。两者由同一个生成关系给出，恰好在当前发生处有别。这样可以检验「无例外」与「无法闭合全体」之间的依赖，代价是两个谓词。它们都没有被认作阳具函数。数学上无法借此消除[同一论域、同一谓词的矛盾](../experiments/Exception.lean)。特别要留意，这里用一个已给定的类型讨论其成员能否共同到场，仍然预设了一个外延意义的论域。
+**决定五**　把「已在场」和「已作为材料进入当前报告」分别形式化。两者由同一个生成关系给出，恰好在当前发生处有别。这样可以检验「无例外」与「无法闭合全体」之间的依赖，代价是两个谓词。它们都没有被认作阳具函数。数学上无法借此消除[同一论域、同一谓词的矛盾](../experiments/cross-case/Exception.lean)。特别要留意，这里用一个已给定的类型讨论其成员能否共同到场，仍然预设了一个外延意义的论域。

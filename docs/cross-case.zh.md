@@ -8,7 +8,7 @@
 
 ## 一、每一次都说不完，是否有某一件事永远说不出？
 
-[原文卡 · 半说](../cases/a06-half-said-truth/SOURCE.md) · [原文卡 · 非全](../cases/not-all/SOURCE.md) · [证明](../experiments/HalfSaying.lean)
+[原文卡 · 半说](../cases/a06-half-said-truth/SOURCE.md) · [原文卡 · 非全](../cases/not-all/SOURCE.md) · [证明](../experiments/cross-case/HalfSaying.lean)
 
 A06 允许一句「我同意」被当作赞同、讽刺或举例。下一页可以准确说明上一页的用法，但这次说明也有自己的用法。我们保留 A06 的 `printed` 和 `reportExact`，把有限的言说接成可以一直延续的历史。这里有一个很强的假设，每次说明都准确，而且保留此前的全部记录。
 
@@ -49,7 +49,7 @@ A06 允许一句「我同意」被当作赞同、讽刺或举例。下一页可�
 
 ## 二、两组各八张图，为什么只重合五张？
 
-[四话语](../cases/a04-four-discourses/SOURCE.md) · [米兰图转录](../cases/capitalist-discourse/COMPARE.md) · [分析家话语](../cases/a05-analyst-discourse/SOURCE.md) · [证明](../experiments/Discourse.lean)
+[四话语](../cases/a04-four-discourses/SOURCE.md) · [米兰图转录](../cases/capitalist-discourse/COMPARE.md) · [分析家话语](../cases/a05-analyst-discourse/SOURCE.md) · [证明](../experiments/cross-case/Discourse.lean)
 
 原四话语沿方格周边顺时针读。米兰的资本主义话语图沿左上、左下、右上、右下、左上的箭头读。两套案例独立定义的后继函数在逐符号对应下完全相同，都是 S₁ → S₂ → a → $ → S₁。这个对应由 `successor` 和 `faithful` 检查。`routeIff` 还表明，对任意填法，沿米兰路径满足该次序，恰好等价于交换左列两项之后沿周边满足它。
 
@@ -78,7 +78,7 @@ A06 允许一句「我同意」被当作赞同、讽刺或举例。下一页可�
 
 ## 三、「自由」是存在一种拆法，还是双方都可以先走？
 
-[博罗梅安装置的演示](../cases/c06-borromean/SOURCE.md) · [原模型](../cases/c06-borromean/interpretations/directed-release/Model.lean) · [证明](../experiments/Freedom.lean)
+[博罗梅安装置的演示](../cases/c06-borromean/SOURCE.md) · [原模型](../cases/c06-borromean/interpretations/directed-release/Model.lean) · [证明](../experiments/cross-case/Freedom.lean)
 
 在 C06 相同的六条候选等待边上，保留原来的合法拆序和强行取走一件的规则。
 
@@ -91,7 +91,7 @@ A06 允许一句「我同意」被当作赞同、讽刺或举例。下一页可�
 
 ## 四、例外若构成全体，删去例外就应当有代价
 
-[原文卡](../cases/a02-masculine-exception/SOURCE.md) · [证明](../experiments/Exception.lean)
+[原文卡](../cases/a02-masculine-exception/SOURCE.md) · [证明](../experiments/cross-case/Exception.lean)
 
 `noMalePair` 在任意原版 Kripke 框架上证明，同域、同谓词的全称与反例见证不能共存。`coexistenceNotImplication` 在完全相同的自然数框架上改用恒真谓词，给出「无例外」却没有「非全」的对照。
 
@@ -101,7 +101,7 @@ A06 允许一句「我同意」被当作赞同、讽刺或举例。下一页可�
 
 ## 五、性关系与配对，取消单值要求能解决什么？
 
-[原文卡](../cases/a03-sexual-nonrapport/SOURCE.md) · [证明](../experiments/Relations.lean)
+[原文卡](../cases/a03-sexual-nonrapport/SOURCE.md) · [证明](../experiments/cross-case/Relations.lean)
 
 沿用 A03 无标记时允许的独立重命名，把函数放宽为任意二元关系。`classify` 证明，对任意大小的两侧，只有空关系和全关系能保持不变。只要有一对相连，独立置换便能把它移到任意一对。
 
@@ -109,7 +109,7 @@ A06 允许一句「我同意」被当作赞同、讽刺或举例。下一页可�
 
 ## 六、唱片反例，怎样在旧实验里认错了欲望之因？
 
-[对象 a 的原文卡](../cases/b05-object-cause/SOURCE.md) · [证明](../experiments/Desire.lean)
+[对象 a 的原文卡](../cases/b05-object-cause/SOURCE.md) · [证明](../experiments/cross-case/Desire.lean)
 
 B05 的收藏者寻找有编号的首版。我给出一个竞争规则，保持原收藏者的判定方式，另要求货架上陈列着可供比较的再版。这里的再版无须买下。
 
@@ -126,7 +126,7 @@ B05 的收藏者寻找有编号的首版。我给出一个竞争规则，保持�
 
 ## 七、两个可以删掉大量拉康术语的证明
 
-[A07](../cases/a07-signifier-represents/SOURCE.md) · [C01](../cases/c01-subject-supposed-to-know/SOURCE.md) · [证明](../experiments/BlindSpots.lean)
+[A07](../cases/a07-signifier-represents/SOURCE.md) · [C01](../cases/c01-subject-supposed-to-know/SOURCE.md) · [证明](../experiments/cross-case/BlindSpots.lean)
 
 A07 两条标注中第一能指恒为「七号」。只读第二能指就能恢复全部标注。要显示第一项也不可删，至少要有同一第二能指配上不同第一能指、得到不同位置的记录，见 `secondOnlyIff`。
 

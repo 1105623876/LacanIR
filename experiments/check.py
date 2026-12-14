@@ -37,7 +37,11 @@ def original(name):
 
 lean, version = compiler(None)
 print(version, flush=True)
-studies = {p.stem: p for p in sorted(HERE.glob("*.lean"))}
+studies = {}
+for path in sorted(HERE.glob("*/*.lean")):
+    if path.stem in studies:
+        raise SystemExit(f"Duplicate module: {studies[path.stem]} and {path}")
+    studies[path.stem] = path
 selected = sys.argv[1:] or list(studies)
 if not selected or not set(selected) <= studies.keys():
     raise SystemExit(f"Available studies: {', '.join(studies)}")
@@ -52,7 +56,7 @@ def build(name, work):
         for line in src.read_text().splitlines():
             if line.startswith("import "):
                 build(line.split()[1], work)
-        print(f"\n{src.name}", flush=True)
+        print(f"\n{src.relative_to(HERE)}", flush=True)
     else:
         src = work / (name + ".lean")
         src.write_bytes(original(name))
