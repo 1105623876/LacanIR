@@ -2,6 +2,8 @@
 
 **原典定位**　Jacques Lacan，*Le Séminaire, livre XVII, L’envers de la psychanalyse*，1969-11-26 讲次，[ALI 合订转录第 664–665 页](https://ecole-lacanienne.net/wp-content/uploads/2016/04/seminaire_seminario_transcription_ALI_1967_1974-1.pdf#page=664)；对照 1969-12-17 讲次开头的[四式并列图，第 683 页](https://ecole-lacanienne.net/wp-content/uploads/2016/04/seminaire_seminario_transcription_ALI_1967_1974-1.pdf#page=683)。页码按 ELP 托管的合订 PDF，下同。转录图有字距错位，以下统一把图中部分显示为 @ 的小客体记作 a。
 
+**法文与译法**　PDF 第 665 页的 « la succession des lettres de cet algèbre, ne peut pas être dérangée »，可译为「这一代数中字母的相继次序不能打乱。」这段话处在一个条件句里。先固定相继次序，再问四分之一转能生成几种结构。只固定四个字母的名单，会放进更多排法。法文拼写沿用所链转录本。
+
 **原文说了什么**　拉康给出一个条件：如果不打乱字母的相继次序，那么将它们整体轮转四分之一圈，就只得到四种结构。这里的限制排除了任意交换两项的自由。
 
 **两种读法**

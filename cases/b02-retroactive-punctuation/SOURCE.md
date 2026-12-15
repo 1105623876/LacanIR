@@ -2,6 +2,8 @@
 
 **原文定位**　Jacques Lacan，[《Subversion du sujet et dialectique du désir dans l’inconscient freudien》](https://recherche-lacan.gnipl.fr/2015/07/05/les-ecrits-subversion-du-sujet-et-dialectique-du-desir-dans-linconscient-freudien-1960/)，1960 年 9 月鲁瓦约蒙会议报告，《Écrits》第 805–806 页，图一之后论缝合点的历时功能及 s(A) 的段落。
 
+**法文与译法**　《Écrits》第 805 页的 « elle ne boucle sa signification qu’avec son dernier terme »，可译为「句子直到最后一项才完成意义的闭合。」紧接着的 « scellant leur sens par son effet rétroactif » 说后项以回溯作用定下先前各项的意义。这里还留着一个问题，读者此前是否已经认定了某种意义？[第二次尝试](RERUN.md)让两位读者得到同一个终局解释，只有一位改了口。
+
 **原文在说什么**　第 805 页用句子的末项来说明：先行的项预期着后续，后来出现的项又反过来确定先行各项的意义。第 806 页把 s(A) 标为意义成为成品的断句位置。这里的断句可以由后续词语完成，不限于纸上的标点符号。
 
 **两种读法与建模假设**　一种读法允许新词给整句增添内容，但已出现的词在首次出现时就取得不可更改的唯一解释。另一种读法允许在收束时回头确定先前某个词在句中的作用。要区分二者，须固定前文和语境，比较的也得是同一个旧词。仅比较两句完整输出是否不同，没有抓住回溯。

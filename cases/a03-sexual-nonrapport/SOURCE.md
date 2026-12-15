@@ -1,6 +1,8 @@
 # A03｜「关系写不出」能推出「相遇不发生」吗？
 
-**原典定位**　Jacques Lacan，*Le Séminaire, livre XX, Encore*，[1973-06-26 讲次，Acheronta 法文转录](https://www.acheronta.org/encore/encore13.htm)。近结尾先论不可能，再讲症状、情感的相遇，接着谈爱如何把偶然移向必然。以下为意译。
+**原典定位**　Jacques Lacan，*Le Séminaire, livre XX, Encore*，[1973-06-26 讲次，Acheronta 法文转录](https://www.acheronta.org/encore/encore13.htm)。近结尾先论不可能，再讲症状、情感的相遇，接着谈爱如何把偶然移向必然。
+
+**法文与译法**　讲次末段的 « il ne cesse pas de ne pas s’écrire »，可译为「它不停地写不出来。」保留两处否定。后文谈相遇时改用 « cesse de ne pas s’écrire »，即「不再写不出来」。把两者都简化成「没有关系」，会直接抹掉本案要检验的相遇与必然性之别。
 
 **原文说了什么**　拉康用「不停地写不出来」刻画性关系的不可能。同一段又写到相遇：症状与情感的相逢，会让人一时仿佛看见某种关系已经写进彼此的命运。那一刻的发生与关系作为必然公式的成立，不能互换。
 

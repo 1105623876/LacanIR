@@ -1,6 +1,8 @@
 # A07｜名单能查到人，为什么还要「另一个能指」？
 
-**原典定位**　Jacques Lacan，*Le Séminaire, livre XVII, L’envers de la psychanalyse*，1969-12-17 讲次，[ALI 合订转录第 683 页，四式之后首段](https://ecole-lacanienne.net/wp-content/uploads/2016/04/seminaire_seminario_transcription_ALI_1967_1974-1.pdf#page=683)；另见 1969-11-26 讲次[第 664 页开头](https://ecole-lacanienne.net/wp-content/uploads/2016/04/seminaire_seminario_transcription_ALI_1967_1974-1.pdf#page=664)，区分主体与活生生的个体。以下为意译。
+**原典定位**　Jacques Lacan，*Le Séminaire, livre XVII, L’envers de la psychanalyse*，1969-12-17 讲次，[ALI 合订转录第 683 页，四式之后首段](https://ecole-lacanienne.net/wp-content/uploads/2016/04/seminaire_seminario_transcription_ALI_1967_1974-1.pdf#page=683)；另见 1969-11-26 讲次[第 664 页开头](https://ecole-lacanienne.net/wp-content/uploads/2016/04/seminaire_seminario_transcription_ALI_1967_1974-1.pdf#page=664)，区分主体与活生生的个体。
+
+**法文与译法**　PDF 第 683 页的 « ce qui représente un sujet pour un autre signifiant »，可译为「为另一个能指代表一个主体。」这里的 *pour* 让我们保留第二个能指的位置。至于关系是否真的需要两个能指，可以反过来试着删掉第一个。[这项复查](../../experiments/cross-case/BlindSpots.lean)发现，本案两行资料只读第二个就足够了。
 
 **原文说了什么**　拉康用「一个能指为另一个能指代表主体」区别能指与记号。后一个能指无须是了解情况的收信人。这里要解释的主体也不能直接拿一个可查到姓名的个体替代。
 

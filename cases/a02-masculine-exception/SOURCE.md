@@ -1,6 +1,8 @@
 # A02｜使「一切」成立的那个例外，也在「一切」里面吗？
 
-**原典定位**　Jacques Lacan，《L’Étourdit》（署期 1972-07-14），*Scilicet* 4（1973），[原刊第 15–16 页，ELP 转录 PDF 第 6–7 页](https://ecole-lacanienne.net/wp-content/uploads/2026/05/1972-07-14-L_etourdit.pdf#page=6)。从先后解释两条公式处读到下一页对真值的说明。此处依正文意译，不依 PDF 抽取文本中的横线位置。
+**原典定位**　Jacques Lacan，《L’Étourdit》（署期 1972-07-14），*Scilicet* 4（1973），[原刊第 15–16 页，ELP 转录 PDF 第 6–7 页](https://ecole-lacanienne.net/wp-content/uploads/2026/05/1972-07-14-L_etourdit.pdf#page=6)。从先后解释两条公式处读到下一页对真值的说明。此处以正文为据，PDF 抽取文本中的横线位置可能有误。
+
+**法文与译法**　PDF 第 7 页的 « aucune valeur qu’on puisse noter de vérité, ce qui veut dire d’erreur pas plus »，可译为「没有能记作真的值，也同样没有能记作错的值。」末尾几字决定了模型的分岔。在这一点上填入 `false`，就已经给出了一个值。把求值范围单列出来，是本案检验另一种读法的办法。
 
 **原文说了什么**　讨论通常称为男性侧的公式时，拉康把全称与那个为全称设限、从而确认全称的「一」连在一起。他先借函数在某个参数处无法运作作类比，随后特意指出在该点不能照常记下真值或错误。把这个例外直接看成一个取假值的成员，恰好丢掉了这层区别。
 

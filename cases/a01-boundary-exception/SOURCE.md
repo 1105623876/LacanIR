@@ -1,6 +1,8 @@
 # A01｜逐项都满足，凭什么说已经构成一个全体？
 
-**原典定位**　Jacques Lacan，《L’Étourdit》（署期 1972-07-14），刊于 *Scilicet* 4（1973），[原刊第 22 页，ELP 转录 PDF 第 10 页](https://ecole-lacanienne.net/wp-content/uploads/2026/05/1972-07-14-L_etourdit.pdf#page=10)。看两条带否定横线的量词之后、提到 Schreber 之前的论证。下文为意译。
+**原典定位**　Jacques Lacan，《L’Étourdit》（署期 1972-07-14），刊于 *Scilicet* 4（1973），[原刊第 22 页，ELP 转录 PDF 第 10 页](https://ecole-lacanienne.net/wp-content/uploads/2026/05/1972-07-14-L_etourdit.pdf#page=10)。看两条带否定横线的量词之后、提到 Schreber 之前的论证。
+
+**法文与译法**　PDF 第 10 页的 « rien d’existant ne fasse limite de la fonction »，可译为「没有任何存在者为函数划界。」这半句问的是谁能给函数划界。若直接译成「每个对象都满足函数」，读者便看不出为什么还要单独追问一个全体如何得到保证。
 
 **原文说了什么**　拉康反对从「非全」倒推出有某个主体对阳具函数说不。此处他问的是：没有任何存在者为函数划界，凭什么由此确立一个论域的整体？他还谈到主体自身不全，这里只截取前一个问题。
 
