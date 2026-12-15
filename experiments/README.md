@@ -4,6 +4,16 @@
 
 每个研究问题占一个同级目录，笔记放在 [docs](../docs/)。不同目录中的 Lean 模块可以互相引用，也可以直接复用首辑的定义。研究笔记按问题组织，每篇都列出原文、翻译选择、证明和反例。点击文件名可读证明。
 
+## [结尾写好以后，开头才有了另一种可能？](../docs/retroactivity.zh.md)
+
+| 问题 | Lean |
+|---|---|
+| 句末能增加一个前缀原本不容许的读法吗？ | [Earlier](retroactivity/Earlier.lean) |
+| 当初换条路也能走到今天吗？怎样的表格让答案取决于结局？ | [Routes](retroactivity/Routes.lean) |
+| 完全相同的演奏，为什么容许相反的反事实？ | [Refrain](retroactivity/Refrain.lean) |
+| 要让后来选定的主题区分原来可互换的开头，至少需要几个乐句？ | [Distinction](retroactivity/Distinction.lean) |
+| 能否一边永远失去那次开头，一边反复改变对它的判断？ | [OldOpening](retroactivity/OldOpening.lean) |
+
 ## [第一句对第二句也成立](../docs/dire-dit.zh.md)
 
 先读[三个思想实验](../docs/dire-dit.zh.md#三个思想实验)。从「我完全理解你的意思」到「我喜欢你」，再到十年后那句「如果当时我答应了你」。

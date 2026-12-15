@@ -21,6 +21,7 @@ models = {
     "Uses": "a06-half-said-truth/interpretations/nested-use",
     "Signs": "a07-signifier-represents/interpretations/chain-and-roster",
     "Attribution": "c01-subject-supposed-to-know/interpretations/position-and-attribution",
+    "Punctuation": "b02-retroactive-punctuation/interpretations/public-commitment",
     "Records": "b05-object-cause/interpretations/substitute-first",
     "Release": "c06-borromean/interpretations/directed-release",
 }
