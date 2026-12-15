@@ -39,7 +39,7 @@ def original(name):
 lean, version = compiler(None)
 print(version, flush=True)
 studies = {}
-for path in sorted(HERE.glob("*/*.lean")):
+for path in sorted(HERE.rglob("*.lean")):
     if path.stem in studies:
         raise SystemExit(f"Duplicate module: {studies[path.stem]} and {path}")
     studies[path.stem] = path

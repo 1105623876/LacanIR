@@ -144,4 +144,4 @@ python3 experiments/check.py
 
 [检查脚本](../experiments/check.py) 将原始案例临时编成可导入的 Lean 模块，米兰预实验沿用原来的拼接次序。检查结束后自动移除临时模块。每份实验独立检查，警告按错误处理，列出各定理的公理依赖。依赖只使用仓库已有的 Lean 工具链与 Python 标准库。
 
-本地研究以 `ca17d8a` 为基线。首辑 CI 只覆盖 `cases/`，没有把此处的实验计入其结果。
+本地研究以 `ca17d8a` 为基线。当时的 CI 只覆盖 `cases/`，历史结果未计入这些实验。[现行检查](verification/README.md)另有一步验证全部跨案例实验。
