@@ -34,7 +34,7 @@ if not rows or len(good) != len(rows):
 reruns = [row["case"] for row in rows if (root/"cases"/row["case"]/"RERUN.md").exists()]
 assert all(len(row["models"]) >= 2 for row in rows if row["case"] in reruns)
 out = ["# LacanIR｜逐案笔记", "",
-       f"{len(rows)} 案有核对过的原典、已编译的 Lean 模型和独立裂缝审查；{len(reruns)} 案另有复跑。本册只收录本次报告中的独立案例，三个预实验另见案例索引。",
+       f"{len(rows)} 案附有原文卡、已编译的 Lean 模型和形式化评议。其中 {len(reruns)} 案另有复跑。本册只收录本次报告中的独立案例，三个预实验另见案例索引。",
        "每案先读原文卡，再看审查。反模型否定的是该案写明的推论，并不自动否定原文。", "",
        "## 目录", ""]
 for row in rows:
@@ -49,7 +49,7 @@ for row in rows:
     title=(case/"SOURCE.md").read_text(encoding="utf-8").splitlines()[0].lstrip("# ").strip()
     title=re.sub(r'^[A-Z][0-9]+\s*[｜|]\s*','',title)
     out += ["", f"## {key}", "", f"**{title}**", "", "### 原文与两种读法", "", get_body(case/"SOURCE.md"),
-           "", "### 独立回译与裂缝", "", get_body(case/"GAP.md")]
+           "", "### 回译与形式化评议", "", get_body(case/"GAP.md")]
     if row["case"] in reruns:
         out += ["", "### 补跑", "", get_body(case/"RERUN.md")]
         second = case / "RERUN-REVIEW.md"
