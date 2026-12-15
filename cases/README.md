@@ -1,6 +1,6 @@
 # 案例索引 · Case index
 
-[中文首页](../README.md) · [English](../README.en.md) · [首辑研究札记](../docs/first-series.zh.md) · [复现与记录](../docs/verification/README.md)
+[中文首页](../README.md) · [English](../README.en.md) · [判决地图](../docs/verdicts.zh.md) · [Verdicts](../docs/verdicts.en.md) · [首辑研究札记](../docs/first-series.zh.md) · [复现与记录](../docs/verification/README.md)
 
 按问题选读。编号沿用最初的研究记录，001–003 是预实验。点进案例可并排读不同解释，带 **Ⅱ** 的案例还可以直接跳到第二次尝试。
 
@@ -59,6 +59,12 @@ Browse by question. The IDs link back to the original studies, with 001–003 ma
 |---|---|---|
 | C06 · [Ⅱ](c06-borromean/RERUN.md) | [两两都能分开，三者合起来呢？](c06-borromean/README.md) | How can three pieces hold together if each pair comes apart? |
 | C07 · [Ⅱ](c07-sinthome-repair/RERUN.md) | [补在原来的错处和补在别处，留下的是同一个结吗？](c07-sinthome-repair/README.md) | Does the site of a repair change the knot? |
+
+## 逻辑时间与断言 · Logical time and assertion
+
+| ID | 问题 | Question |
+|---|---|---|
+| D01 | [三囚犯圆盘问题。我看见你停了，可你看见他停了吗？](d01-logical-time/README.md) | Three prisoners. I saw you stop, but did you see him stop? |
 
 ## 新的读法放在哪里？ · Where does a new reading go?
 

@@ -1,8 +1,19 @@
 # 跨案例实验 · Experiments
 
-[中文首页](../README.md) · [English](../README.en.md) · [首辑案例](../cases/README.md)
+[中文首页](../README.md) · [English](../README.en.md) · [判决地图](../docs/verdicts.zh.md) · [Verdicts](../docs/verdicts.en.md) · [基础案例](../cases/README.md) · [研究关系图](../docs/connections.zh.md) · [Connections](../docs/connections.en.md)
 
 每个研究问题占一个同级目录，笔记放在 [docs](../docs/)。不同目录中的 Lean 模块可以互相引用，也可以直接复用首辑的定义。研究笔记按问题组织，每篇都列出原文、翻译选择、证明和反例。点击文件名可读证明。
+
+## [两次失败，能写出一本从未存在过的书吗？](../docs/virtual.zh.md)
+
+| 问题 | Lean |
+|---|---|
+| 原著和电影各自漏掉了一点东西，为什么第三种写法反而要舍弃它们的共识？ | [Adaptation](virtual/Adaptation.lean) |
+| 只知道双方都遗漏了区别，何时足以唯一确定一个标准？ | [Third](virtual/Third.lean) |
+| 如果要求保留所有有争议的区分，要付出什么代价？ | [Disagreement](virtual/Disagreement.lean) |
+| 第三种写法能从原有写法里选出来吗？只看电影够吗？ | [OneTurn](virtual/OneTurn.lean) |
+| 若可以写出第三项，再把它拿来改编，最终能写出什么？ | [Rewrites](virtual/Rewrites.lean) |
+| 想象中的书一旦出版，还能给另外两部作品当标准吗？ | [Publication](virtual/Publication.lean) |
 
 ## [结尾写好以后，开头才有了另一种可能？](../docs/retroactivity.zh.md)
 
@@ -66,6 +77,6 @@ python3 experiments/check.py
 python3 experiments/check.py Whole Discourse
 ```
 
-[检查脚本](check.py) 编译全部实验，也可以按模块名选择并自动编译依赖。模块名在各组间保持唯一。临时文件在检查后移除。原始案例由 [首辑验证器](../scripts/verify.py) 单独检查。
+[检查脚本](check.py) 编译全部实验，也可以按模块名选择并自动编译依赖。模块名在各组间保持唯一。临时文件在检查后移除。[Lean CI](../.github/workflows/ci.yml) 先检查[基础案例](../scripts/verify.py)，再运行第一条命令，递归检查本目录下所有 Lean 文件。
 
-The first command checks every experiment. The second checks the named modules and their imports. The research notes are in Chinese. CI covers the original cases only.
+The first command checks every experiment. The second checks the named modules and their imports. The research notes are in Chinese. Lean CI runs the full experiment check after verifying the cases.

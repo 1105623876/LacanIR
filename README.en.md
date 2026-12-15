@@ -1,54 +1,100 @@
 # LacanIR
 
-[简体中文](README.md) · **English**　　[Case index](cases/README.md) · [Experiments](experiments/README.md) · [Research notes in Chinese](docs/first-series.zh.md) · [Reproduce the proofs](docs/verification/README.md)
+[简体中文](README.md) · **English**　 /　 [Verdict map](docs/verdicts.en.md) · [Connections](docs/connections.en.md) · [Cases](cases/README.md) · [Experiments](experiments/README.md) · [Reproduce](docs/verification/README.md)
 
 > We do not aim to prove Jacques Lacan right. We aim to make Lacan formally disputable in Lean 4.
 
-## Is there a fifth step?
+**If every utterance leaves something unsaid, must there be one thing we can never say?**
 
-In Milan, Lacan drew a diagram of capitalist discourse. Start at the barred subject and follow the arrows. Four steps bring you back to where you started.
+“I agree.” Was that assent, irony, or just an example? Add a page explaining how the remark was used. The explanation itself might be offered in earnest or as another example.
 
-```text
-$  →  S₁  →  S₂  →  a  →  $
+| What you have read | Use of the first remark | Use of page one | Use of page two |
+|---|:---:|:---:|:---:|
+| The first remark | Open | — | — |
+| Page one | Known | Open | — |
+| Page two | Known | Known | Open |
+
+Keep adding pages. Every row has a gap. Follow any one column down and its gap gets filled.
+
+<details>
+<summary><b>What if you could read all the finite pages at once?</b></summary>
+
+As an observer of the entire record you can recover every earlier use. Now say “I’ve read it all.” That report is another event whose use calls for an explanation. Which events belong to the question has changed.
+
+[Two readings of half-saying](cases/a06-half-said-truth/README.md) · [Finite pages](experiments/cross-case/HalfSaying.lean#L69) · [Count the act of reporting](experiments/enunciation/Omega.lean#L90)
+
+</details>
+
+### When do two reports stop being interchangeable?
+
+Yesterday you and I each submitted a report presenting the same archive. Today someone says, “I meant the one **you** submitted.” Can we still swap the reports?
+
+<details>
+<summary><b>Try holding that reply fixed</b></summary>
+
+Fix the archive but let later references move with the reports. The swap works. Hold that particular reply to your report fixed as well and the swap fails. A later remark can distinguish two earlier positions that used to be interchangeable.
+
+[Thought experiment](docs/places.zh.md) · [Allow the swap](experiments/places/Replacement.lean#L154) · [Fix the reply](experiments/places/Replacement.lean#L32)
+
+</details>
+
+### Should the better novel remain unwritten?
+
+A disappointing film sends you straight to the bookshop. The novel lets you down too. Even the original author never wrote the book you imagined in the cinema.
+
+<details>
+<summary><b>Write it, then give it to another reader</b></summary>
+
+The novel groups three scenes as `001`. The film groups them as `011`. With only two treatments, a rewrite that captures a distinction each work missed must give `010`, up to swapping the labels. Give the film and the rewrite to another reader. By the same rule the missing book is now the original.
+
+That defeats the idea that the third work always ranks higher. A fourth scene lets us construct a candidate that can still consistently rank above both originals after publication.
+
+[Žižek’s example and our adaptation](docs/virtual.zh.md) · [Three scenes](experiments/virtual/Adaptation.lean#L59) · [The fourth scene](experiments/virtual/Publication.lean#L145)
+
+</details>
+
+## Which inferences survive?
+
+We take a passage, build competing readings and make their assumptions explicit in Lean 4. **Each verdict concerns a particular inference.** After checking the proof, we go back to the passage. What licenses the translation?
+
+| Claim | Verdict | Deciding test |
+|---|---|---|
+| [There are exactly four discourse grids.](cases/a04-four-discourses/README.md) | ✓ Conditional | Fix the slots and cyclic order. [A four-step return alone is too weak.](cases/a04-four-discourses/interpretations/fixed-grid/Model.lean#L77) |
+| [A cycle guarantees perpetual motion.](cases/capitalist-discourse/COMPARE.md) | ✗ Counterexample | Spend a counter per move. Step four brings you home [with nothing left for step five](cases/capitalist-discourse/interpretations/depleting-loop/Results.lean.inc#L26). |
+| [Two rows prove both signifiers are indispensable.](cases/a07-signifier-represents/SOURCE.md) | ≈ Underdetermined | “Seven, report.” “Seven, absent.” [The second sign alone suffices.](experiments/cross-case/BlindSpots.lean#L14) |
+| [An open future keeps every past opportunity alive.](docs/dire-dit.zh.md) | ✗ Counterexample | [Branches that never merge](experiments/dire-dit/Reentry.lean#L68) can still grow forever. |
+| [The prisoners must act in haste to know their colours.](cases/d01-logical-time/README.md) | ? Open | [Who saw whom hesitate](cases/d01-logical-time/interpretations/suspensions/Model.lean#L90) can settle the evidence. The urgency remains unexplained. |
+
+**[Explore all 25 cases and the cross-case results in the verdict map →](docs/verdicts.en.md)**
+
+## How does a question travel between models?
+
+```mermaid
+flowchart TD
+  A["Each gloss has a use of its own"] --> B["A gap on every page"]
+  B --x C["One permanent gap"]
+  A --> D["Count the reading as an event"]
+  D --> E["A reply can distinguish two reports"]
+  E -.-> F["Can acting produce evidence for a judgment?"]
 ```
 
-Give two readers the diagram and four counters each. The first keeps every counter. The second gives up one at each step.
+Solid arrows have constructions or proofs. Crosses mark failed inferences. Dotted arrows are open questions. [Follow four paths through the proofs →](docs/connections.en.md)
 
-| Reader | Start | After four steps | A fifth step? |
-|---|---|---|---|
-| Keeps the counters | `$` with 4 | `$` with 4 | Yes |
-| Spends a counter per step | `$` with 4 | `$` with 0 | No |
+## Where we changed our minds
 
-Hide the counters and the two readers trace exactly the same arrows. Something stranger follows. **Ask the second reader for a walk of any finite length and you can give them enough counters to do it. Give them any finite supply and they will eventually stop.**
+- **Right count, wrong identity.** Two filters agree on five diagrams. Change the starting grid. There are still five, but [the fifth one changes](experiments/cross-case/Discourse.lean#L55).
+- **Pairwise waiting can lock a group of three.** A waits for B, B for C, C for A. Require either survivor to be free to move first after any cut, and [both previous solutions disappear](experiments/cross-case/Freedom.lean#L21).
+- **Do two pauses establish logical time?** If everyone pauses publicly and in unison, [two models rule out exactly the same colour assignments](cases/d01-logical-time/interpretations/suspensions/Model.lean#L208). Their final answers cannot distinguish them.
 
-We added the counters. Lacan spoke of a discourse that runs too fast and consumes itself. Lean establishes how little the visible cycle alone settles about its continuation. Whether the counters belong in a reading of Lacan is open to dispute.
-
-[Read the Milan passage and diagram](cases/capitalist-discourse/COMPARE.md) · [Compare the rules](cases/capitalist-discourse/README.md) · [Check the exhaustion proof](cases/capitalist-discourse/interpretations/depleting-loop/Results.lean.inc) · [Compare the models in Lean](cases/capitalist-discourse/comparison/Separation.lean.inc)
-
-## How do we know we are still talking about Lacan?
-
-We want to find out what follows from Lacan’s ideas, including consequences he may never have anticipated. Each case has to survive a question in both directions.
-
-From the text to the proof, **what in the passage licenses this definition?** From the proof back to the text, **when we translate the theorem into words, are we still answering the original question?**
-
-Rival readings of one passage can live side by side. Each case keeps the source, the assumptions a reading adds, the proofs, and the objections together. A counterexample may cost us a reading. It may also reveal that we changed the question.
-
-| Start with a question | Where the dispute lies |
-|---|---|
-| [How can there be no exception and still a *not-all*?](cases/not-all/README.md) | A change in the semantics of negation lets the two formulas coexist. [How could an exception constitute a whole?](cases/a02-masculine-exception/README.md) |
-| [Why exactly four discourses?](cases/a04-four-discourses/README.md) | Fix the positions and cyclic order and four arrangements follow. Test only for a return after four turns and standing still passes too. |
-| [Can an ending change the words we have already read?](cases/b02-retroactive-punctuation/RERUN.md) | In a small Chinese grammar, the ending settles whether 在 marks a location or an ongoing action. Did the reader have to retract an earlier judgment? |
-| [Cut one ring. Are the other two free?](cases/c06-borromean/RERUN-REVIEW.md) | The model asks whether some order of removal works. Does that capture what Lacan meant by *free*? |
-
-[Browse all cases by theme →](cases/README.md) The first collection contains three pilot studies and 21 further cases. Eight include a second attempt and its independent review. The index is bilingual. Most case notes are in Chinese, with links to French sources and Lean code.
+[First collection review](docs/first-series.zh.md) · [Case and source index](cases/README.md) · [Experiments and proofs](experiments/README.md) · Most detailed notes are in Chinese.
 
 ## Run the checks
 
-Use Python 3.9+ and the Lean 4 release specified in [lean-toolchain](lean-toolchain). No Mathlib dependency. Run these commands from the repository root.
+Use Python 3.9+ and the [pinned Lean 4 release](lean-toolchain). No Mathlib dependency. From the repository root run both commands.
 
 ```sh
 python3 scripts/verify.py
-python3 scripts/verify.py --case capitalist-discourse
+python3 experiments/check.py
 ```
 
-The first command checks every case. The second checks the opening example. [GitHub Actions](.github/workflows/ci.yml) runs the same verifier. The [reproduction guide](docs/verification/README.md) covers compiler selection, the reconstruction of pilot sources, and the distinction between archived reports and a fresh run.
+[Lean CI](.github/workflows/ci.yml) checks cases first and then compiles all cross-case experiments. [Reproduction guide and historical records](docs/verification/README.md)
