@@ -12,6 +12,8 @@
 
 | 待检验的命题 | 判决 | 决定结果的那一步 · Lean 证明 |
 |---|---|---|
+| [必须知道对方没看穿我，才能从沉默中得到答案吗？](silence.zh.md) | **✓ 有条件成立** | 校对员只为避免错印才付费提异议。只要编辑还不能排除对方看穿了试探，错稿也可能换来沉默。 [`mustKnowIgnorance`](../experiments/silence/Warnings.lean#L78) · [`hidden`](../experiments/silence/Warnings.lean#L99) |
+| [越早坦白，双方最后知道得越多吗？](silence.zh.md) | **✗ 有反例** | 先坦白会改变出错时的回应。后坦白，双方最后都能知道答案。 [`earlyOnlyOne`](../experiments/silence/Disclosure.lean#L64) · [`bothLater`](../experiments/silence/Disclosure.lean#L48) |
 | [每次都有遗漏，必有一件事永远说不出吗？](cross-case.zh.md) | **✗ 有反例** | 第 n 页恰能还原编号小于 n 的用途。每页都漏掉自身的用途，每项却都能在下一页读到。 [`exactlyWhen`](../experiments/cross-case/HalfSaying.lean#L69) · [`pair`](../experiments/cross-case/HalfSaying.lean#L79) |
 | [什么条件下能逃出任何可数清单？](enunciation.zh.md) | **✓ 有条件成立** | 每次都能继续，且每条严格递增的可数链都有上界，就能构造出清单及其全部前史都遗漏的发生。自然数链说明仅有后继不够。 [`diagonal`](../experiments/enunciation/Diagonal.lean#L35) · [`finiteStages`](../experiments/enunciation/Diagonal.lean#L65) |
 | [抹去坐标，位置就分不清了吗？](places.zh.md) | **✗ 有反例** | 五箭头图只允许一种对应。完整六箭头图已经能区分四点。米兰图只留四步循环时，任何点都可以被转到别处。 [`rigid`](../experiments/places/Places.lean#L46) · [`sixRigid`](../experiments/places/Tetrahedron.lean#L46) · [`milanFlat`](../experiments/places/Places.lean#L228) |
