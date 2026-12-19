@@ -12,6 +12,8 @@
 
 | 待检验的命题 | 判决 | 决定结果的那一步 · Lean 证明 |
 |---|---|---|
+| [「有人信 P」成为共同信念，就真的有人信吗？](belief.zh.md) | **✗ 有反例** | 两人都确信 P 假，各自确信对方信 P。任意多层的相互归信仍允许这个错误。 [`eachDefers`](../experiments/belief/Supposition.lean#L37) · [`unnamedCommon`](../experiments/belief/Supposition.lean#L56) |
+| [最先公开说「我不信」的人能最后才退出吗？](belief.zh.md) | **✓ 有条件成立** | 三人都不信。公开一句真话后，只有说话者还认为另外两人中多半有人信。 [`persistence`](../experiments/belief/Ritual.lean#L105) · [`lastToStop`](../experiments/belief/Ritual.lean#L130) |
 | [必须知道对方没看穿我，才能从沉默中得到答案吗？](silence.zh.md) | **✓ 有条件成立** | 校对员只为避免错印才付费提异议。只要编辑还不能排除对方看穿了试探，错稿也可能换来沉默。 [`mustKnowIgnorance`](../experiments/silence/Warnings.lean#L78) · [`hidden`](../experiments/silence/Warnings.lean#L99) |
 | [越早坦白，双方最后知道得越多吗？](silence.zh.md) | **✗ 有反例** | 先坦白会改变出错时的回应。后坦白，双方最后都能知道答案。 [`earlyOnlyOne`](../experiments/silence/Disclosure.lean#L64) · [`bothLater`](../experiments/silence/Disclosure.lean#L48) |
 | [每次都有遗漏，必有一件事永远说不出吗？](cross-case.zh.md) | **✗ 有反例** | 第 n 页恰能还原编号小于 n 的用途。每页都漏掉自身的用途，每项却都能在下一页读到。 [`exactlyWhen`](../experiments/cross-case/HalfSaying.lean#L69) · [`pair`](../experiments/cross-case/HalfSaying.lean#L79) |
