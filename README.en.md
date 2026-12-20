@@ -1,6 +1,6 @@
 # LacanIR
 
-[简体中文](README.md) · **English**　 /　 [Verdict map](docs/verdicts.en.md) · [Connections](docs/connections.en.md) · [Cases](cases/README.md) · [Experiments](experiments/README.md) · [Reproduce](docs/verification/README.md)
+[简体中文](README.md) · **English**　 /　 [Verdict map](docs/verdicts.en.md) · [Connections](docs/connections.en.md) · [Cases](cases/README.md) · [Experiments](experiments/README.md) · [Reproduce](docs/verification/README.md) · [MITNC-1.0](LICENSE)
 
 > We do not aim to prove Jacques Lacan right. We aim to make Lacan formally disputable in Lean 4.
 
