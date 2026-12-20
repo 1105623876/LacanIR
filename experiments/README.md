@@ -4,6 +4,13 @@
 
 每个研究问题占一个同级目录，笔记放在 [docs](../docs/)。不同目录中的 Lean 模块可以互相引用，也可以直接复用首辑的定义。研究笔记按问题组织，每篇都列出原文、翻译选择、证明和反例。点击文件名可读证明。
 
+## [没有人愿意处罚别人，谁来处罚第一个拒绝的人？](../docs/enforcement.zh.md)
+
+| 问题 | Lean |
+|---|---|
+| 执行处罚也要自付代价。追责有最后一层和没有最后一层，差别在哪里？ | [Sanctions](enforcement/Sanctions.lean) |
+| 三人都公开反对时，两人联手退出和撤掉一人的处罚权有何不同？ | [EnforcementRing](enforcement/EnforcementRing.lean) |
+
 ## [最先说「我不信」的人，为什么最后才停下来？](../docs/belief.zh.md)
 
 | 问题 | Lean |
