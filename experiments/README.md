@@ -10,6 +10,8 @@
 |---|---|
 | 执行处罚也要自付代价。追责有最后一层和没有最后一层，差别在哪里？ | [Sanctions](enforcement/Sanctions.lean) |
 | 三人都公开反对时，两人联手退出和撤掉一人的处罚权有何不同？ | [EnforcementRing](enforcement/EnforcementRing.lean) |
+| [每个人都怕受罚，能否根本没人打算罚谁？](../docs/efficacy.zh.md) | [Forecast](enforcement/Forecast.lean) |
+| [读完所有人的行动计划，能看出哪一次执行另有保证吗？](../docs/efficacy.zh.md) | [Backing](enforcement/Backing.lean) |
 
 ## [最先说「我不信」的人，为什么最后才停下来？](../docs/belief.zh.md)
 
